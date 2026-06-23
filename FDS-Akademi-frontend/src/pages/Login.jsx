@@ -10,7 +10,7 @@ import { ArrowLeft, Lock, AlertCircle } from 'lucide-react';
 
 
 
-import bgFaculte from '../assets/faculTe des sciences - UEH.jpg';
+import bgFaculte from '../assets/faculte-sciences-ueh.jpg';
 
 
 
